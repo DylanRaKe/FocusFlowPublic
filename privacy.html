@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Politique de Confidentialité - FocusFlow</title>
+    <meta name="description" content="Politique de confidentialité de FocusFlow. Découvrez comment nous collectons, utilisons et protégeons vos données.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --focusFlowDark: #454851;
+            --focusFlowPrimary: #73956f;
+            --focusFlowSecondary: #7bae7f;
+            --focusFlowTertiary: #95d7ae;
+            --focusFlowLight: #fceff9;
+        }
+
+        body {
+            font-family: 'Rubik', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: linear-gradient(135deg, var(--focusFlowLight) 0%, #ffffff 50%, var(--focusFlowTertiary) 100%);
+            color: var(--focusFlowDark);
+            line-height: 1.6;
+            min-height: 100vh;
+        }
+
+        header {
+            padding: 2rem 1rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1rem;
+        }
+
+        .logo {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: var(--focusFlowPrimary);
+            text-decoration: none;
+            letter-spacing: -0.5px;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            flex-wrap: wrap;
+        }
+
+        nav a {
+            color: var(--focusFlowDark);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: var(--focusFlowPrimary);
+        }
+
+        .content {
+            max-width: 800px;
+            margin: 3rem auto;
+            padding: 0 1rem;
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border-radius: 24px;
+            box-shadow: 0 8px 32px rgba(115, 149, 111, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            padding: 3rem;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 4vw, 3rem);
+            font-weight: 700;
+            color: var(--focusFlowDark);
+            margin-bottom: 1rem;
+        }
+
+        .last-updated {
+            color: var(--focusFlowDark);
+            opacity: 0.7;
+            margin-bottom: 2rem;
+            font-size: 0.9rem;
+        }
+
+        h2 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--focusFlowPrimary);
+            margin-top: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--focusFlowDark);
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+            color: var(--focusFlowDark);
+            opacity: 0.9;
+        }
+
+        ul {
+            margin-left: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        li {
+            margin-bottom: 0.5rem;
+            color: var(--focusFlowDark);
+            opacity: 0.9;
+        }
+
+        a {
+            color: var(--focusFlowPrimary);
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        footer {
+            background: var(--focusFlowDark);
+            color: white;
+            padding: 3rem 1rem;
+            text-align: center;
+            margin-top: 4rem;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+
+        .footer-links a {
+            color: white;
+            text-decoration: none;
+            opacity: 0.8;
+            transition: opacity 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            opacity: 1;
+        }
+
+        .footer-text {
+            opacity: 0.7;
+            font-size: 0.9rem;
+        }
+
+        @media (max-width: 768px) {
+            .content {
+                padding: 2rem 1.5rem;
+            }
+
+            nav ul {
+                gap: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">FocusFlow</a>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="privacy.html">Confidentialité</a></li>
+                <li><a href="terms.html">Conditions</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="content">
+        <h1>Politique de Confidentialité</h1>
+        <p class="last-updated">Dernière mise à jour : 27 décembre 2025</p>
+
+        <h2>1. Introduction</h2>
+        <p>
+            FocusFlow ("nous", "notre", "l'application") s'engage à protéger votre vie privée. Cette Politique de Confidentialité explique comment nous collectons, utilisons, divulguons et protégeons vos informations lorsque vous utilisez notre application iOS FocusFlow.
+        </p>
+
+        <h2>2. Informations que nous collectons</h2>
+        <h3>2.1 Informations que vous fournissez</h3>
+        <p>
+            FocusFlow collecte uniquement les données que vous créez dans l'application :
+        </p>
+        <ul>
+            <li>Tâches que vous créez (titres, catégories, durées estimées)</li>
+            <li>Sessions Pomodoro (durées, dates, associations avec les tâches)</li>
+            <li>Statistiques de productivité (temps de focus, tâches complétées, streaks)</li>
+        </ul>
+
+        <h3>2.2 Données stockées localement</h3>
+        <p>
+            Toutes vos données sont stockées localement sur votre appareil iOS via SwiftData. Nous n'avons pas accès à ces données et elles ne sont jamais transmises à nos serveurs ou à des tiers.
+        </p>
+
+        <h3>2.3 Permissions</h3>
+        <p>
+            FocusFlow peut demander les permissions suivantes :
+        </p>
+        <ul>
+            <li><strong>Notifications</strong> : Pour vous informer de la fin des sessions Pomodoro et des transitions travail/pause. Ces notifications sont traitées localement sur votre appareil.</li>
+        </ul>
+
+        <h2>3. Comment nous utilisons vos informations</h2>
+        <p>
+            Vos données sont utilisées uniquement pour :
+        </p>
+        <ul>
+            <li>Fonctionner l'application et fournir les fonctionnalités de productivité</li>
+            <li>Calculer et afficher vos statistiques personnelles</li>
+            <li>Envoyer des notifications locales pour les sessions Pomodoro</li>
+            <li>Synchroniser les données entre l'application principale et les extensions (Widget, Live Activities) via App Groups (uniquement sur votre appareil)</li>
+        </ul>
+
+        <h2>4. Partage de données</h2>
+        <p>
+            <strong>Nous ne partageons, ne vendons ni ne transmettons vos données à des tiers.</strong> Toutes vos données restent sur votre appareil iOS.
+        </p>
+        <p>
+            FocusFlow n'utilise aucun service d'analyse tiers, aucun service de publicité, et n'intègre aucun SDK externe qui pourrait collecter vos données.
+        </p>
+
+        <h2>5. Stockage et sécurité</h2>
+        <p>
+            Vos données sont stockées localement sur votre appareil iOS utilisant SwiftData, un framework natif d'Apple. Les données sont chiffrées par le système d'exploitation iOS et protégées par les mécanismes de sécurité d'Apple.
+        </p>
+        <p>
+            Vos données ne quittent jamais votre appareil, sauf si vous :
+        </p>
+        <ul>
+            <li>Effectuez une sauvegarde iCloud (gérée par Apple, soumise à leur politique de confidentialité)</li>
+            <li>Transférez votre appareil via une sauvegarde iTunes/Finder</li>
+        </ul>
+
+        <h2>6. Widget et Live Activities</h2>
+        <p>
+            FocusFlow utilise des Widgets iOS et des Live Activities (Dynamic Island, écran de verrouillage) qui affichent vos tâches actives et le temps restant des sessions. Ces données sont synchronisées via App Groups (uniquement sur votre appareil) et ne sont jamais partagées en dehors de votre appareil.
+        </p>
+
+        <h2>7. Vos droits</h2>
+        <p>
+            Comme toutes vos données sont stockées localement sur votre appareil, vous avez un contrôle total :
+        </p>
+        <ul>
+            <li>Vous pouvez supprimer toutes vos données en désinstallant l'application</li>
+            <li>Vous pouvez modifier, supprimer ou exporter vos données directement dans l'application</li>
+            <li>Vous pouvez refuser les permissions de notifications dans les réglages iOS</li>
+        </ul>
+
+        <h2>8. Enfants</h2>
+        <p>
+            FocusFlow n'est pas destinée aux enfants de moins de 13 ans. Nous ne collectons pas sciemment d'informations personnelles d'enfants. Si vous êtes parent ou tuteur et que vous croyez que votre enfant nous a fourni des informations, contactez-nous.
+        </p>
+
+        <h2>9. Modifications de cette politique</h2>
+        <p>
+            Nous pouvons mettre à jour cette Politique de Confidentialité occasionnellement. Nous vous informerons de tout changement en publiant la nouvelle politique sur cette page et en mettant à jour la date de "Dernière mise à jour".
+        </p>
+
+        <h2>10. Conformité</h2>
+        <p>
+            FocusFlow est conforme au Règlement Général sur la Protection des Données (RGPD) et aux lois applicables sur la protection de la vie privée, car nous ne collectons pas de données personnelles identifiables et toutes les données restent locales sur votre appareil.
+        </p>
+
+        <h2>11. Contact</h2>
+        <p>
+            Pour toute question concernant cette Politique de Confidentialité, contactez-nous à :
+        </p>
+        <p>
+            <strong>Email :</strong> <a href="mailto:privacy@focusflow.app">privacy@focusflow.app</a>
+        </p>
+        <p>
+            <strong>Support :</strong> <a href="mailto:support@focusflow.app">support@focusflow.app</a>
+        </p>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-links">
+                <a href="index.html">Accueil</a>
+                <a href="privacy.html">Politique de Confidentialité</a>
+                <a href="terms.html">Conditions d'Utilisation</a>
+                <a href="mailto:support@focusflow.app">Support</a>
+            </div>
+            <p class="footer-text">© 2025 FocusFlow. Tous droits réservés.</p>
+        </div>
+    </footer>
+</body>
+</html>
